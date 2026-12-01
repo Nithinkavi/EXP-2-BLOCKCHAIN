@@ -9,6 +9,7 @@ A project owner starts a campaign with a funding goal and deadline.
 Contributors can send ETH to the campaign.
 
 
+
 If the goal is met before the deadline, funds are released to the project owner.
 
 
